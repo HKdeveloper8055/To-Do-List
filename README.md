@@ -1,2 +1,2 @@
 # To-Do-List
-A simple day planner! 
+It is simple day planner! 
